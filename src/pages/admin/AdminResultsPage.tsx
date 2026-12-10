@@ -48,7 +48,7 @@ export const AdminResultsPage: React.FC = () => {
 
   const [selectedTeamId, setSelectedTeamId] = useState('');
   const [position, setPosition] = useState('1ST PLACE — WINNER');
-  const [prizeTitle, setPrizeTitle] = useState('Grand Champion — ₹5,000 Cash');
+  const [prizeTitle, setPrizeTitle] = useState('Grand Champion — ₹4,000 Cash');
 
   const [loading, setLoading] = useState(true);
   const [publishing, setPublishing] = useState(false);
@@ -206,7 +206,7 @@ setResults(
 
       setSelectedTeamId('');
       setPosition('1ST PLACE — WINNER');
-      setPrizeTitle('Grand Champion — ₹5,000 Cash');
+      setPrizeTitle('Grand Champion — ₹4,000 Cash');
 
       await loadData();
     } catch (err: any) {
@@ -497,7 +497,7 @@ const handleDelete = async (id: string) => {
                     value={prizeTitle}
                     onChange={(e) => setPrizeTitle(e.target.value)}
                     required
-                    placeholder="Example: Grand Champion — ₹5,000 Cash"
+                    placeholder="Example: Grand Champion — ₹4,000 Cash"
                     className="w-full px-3 py-2 rounded-lg bg-[#07090D] border border-white/10 text-xs font-mono text-white placeholder:text-[#4B5563]"
                   />
                 </div>

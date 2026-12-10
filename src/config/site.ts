@@ -323,7 +323,7 @@ export const TIMELINE_EVENTS: TimelineEvent[] = [
     title: "Grand Valedictory & Prize Distribution",
 
     description:
-      "Final presentations, jury deliberation, certificate issuance, and ₹10,000 cash prize honors.",
+      "Final presentations, jury deliberation, certificate issuance, and ₹9,000 cash prize honors.",
 
     phase_id: "phase-3",
 
@@ -443,18 +443,17 @@ export const PRIZES_DATA: PrizeItem[] = [
 
     title: "CHAMPION",
 
-    amount: "₹5,000",
+    amount: "₹4,000",
 
-    amount_num: 5000,
+    amount_num: 4000,
 
     description:
-      "Grand Winner Trophy + Certificate of Excellence + Direct Recognition & Mentorship",
+      "Certificate of Excellence",
 
     trophy_style: "gold",
 
     perks: [
-      "₹5,000 Cash Prize",
-      "Grand Winner Trophy",
+      "₹4,000 Cash Prize",
       "Certificate of Merit",
       "NIE Innovation Cell Fast-track",
     ],
@@ -476,15 +475,13 @@ export const PRIZES_DATA: PrizeItem[] = [
     amount_num: 3000,
 
     description:
-      "Silver Trophy + Certificate of Excellence + Special Analytics Commendation",
+      "Certificate of Excellence",
 
     trophy_style: "silver",
 
     perks: [
       "₹3,000 Cash Prize",
-      "Runner-up Trophy",
       "Certificate of Merit",
-      "Special Domain Badge",
     ],
 
     sort_order: 2,
@@ -504,15 +501,13 @@ export const PRIZES_DATA: PrizeItem[] = [
     amount_num: 2000,
 
     description:
-      "Bronze Trophy + Certificate of Excellence + Analytics Honor Roll",
+      "Certificate of Excellence",
 
     trophy_style: "bronze",
 
     perks: [
       "₹2,000 Cash Prize",
-      "Bronze Trophy",
       "Certificate of Merit",
-      "Analytics Honor Badge",
     ],
 
     sort_order: 3,

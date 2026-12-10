@@ -408,29 +408,39 @@ export interface Announcement {
 // ============================================================
 
 export interface HackathonResult {
-  id: string;
+  // Existing application / local store compatibility
+  id?: string;
+
+  // Supabase RPC fields
+  result_id?: string;
 
   team_id: string;
-
   team_code: string;
   team_name: string;
 
-  position: string;
+  position: number | string | null;
 
-  prize_title: string;
+  // Team information from Supabase RPC
+  leader_name?: string | null;
+  member_names?: string[] | null;
 
-  leader_name: string;
+  // Prize information
+  prize_id?: string | null;
+  prize_title?: string | null;
+  prize_amount?: number | string | null;
+  prize_description?: string | null;
+  honor_title?: string | null;
 
-  campus: CampusType;
+  // Existing application fields
+  campus?: CampusType;
 
-  published: boolean;
-
+  published?: boolean;
+  published_at?: string | null;
   announced_at?: string | null;
 
   created_at?: string;
   updated_at?: string;
 }
-
 
 // ============================================================
 // AUDIT LOG

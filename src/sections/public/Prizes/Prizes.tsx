@@ -5,7 +5,7 @@
  * Effects added:
  * - 3D Perspective Tilt on Trophy cards with metallic reflections and radial light tracking
  * - Metallic gradient styling: Gold/Amber for Champions, Silver/Slate for 1st Runner Up, Bronze/Copper for 2nd Runner Up
- * - Animated Counter counting from 0 to total prize pool (₹10,000) and individual prize cards on viewport entry
+ * - Animated Counter counting from 0 to total prize pool (₹9,000) and individual prize cards on viewport entry
  * - Spotlight illumination cone on Champions trophy with pulsing celebration sparkles
  * - GSAP ScrollTrigger staggered reveal
  * - Preserves all imports, assets, labels, texts, and PRIZES_DATA values
@@ -281,7 +281,7 @@ export const Prizes: React.FC = () => {
             </p>
 
             <p className="relative mt-2 text-4xl font-black text-orange-400 md:text-5xl text-glow-orange">
-              <AnimatedPrizeValue target={10000} isVisible={inView} />
+              <AnimatedPrizeValue target={9000} isVisible={inView} />
             </p>
           </motion.div>
         </div>

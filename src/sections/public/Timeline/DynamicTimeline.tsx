@@ -133,7 +133,7 @@ const FALLBACK_EVENTS: TimelineEvent[] = [
     station_number: 'EVENT 07',
     title: 'Grand Valedictory & Prize Distribution',
     description:
-      'Final presentations, jury deliberation, certificate issuance, and ₹10,000 cash prize honors.',
+      'Final presentations, jury deliberation, certificate issuance, and ₹9,000 cash prize honors.',
     event_date: null,
     status: 'upcoming',
     sort_order: 7,
